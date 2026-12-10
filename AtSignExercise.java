@@ -18,7 +18,6 @@ public class AtSignExercise {
         List<String> result = new ArrayList<>();
 
         for (String value : values) {
-            Objects.requireNonNull(value, "values must not contain null elements");
             int lastAtIndex = value.lastIndexOf('@');
             if (lastAtIndex >= 0) {
                 String prefix = value.substring(0, lastAtIndex).replace("@", "");
@@ -33,7 +32,7 @@ public class AtSignExercise {
         ArrayList<String> values = new ArrayList<>(Arrays.asList(
                 "Java",
                 "JavaCore",
-                "List",
+                null,
                 "ArrayList",
                 "tran.the.dung@vsi-international.com",
                 "dungtt@gmail.com",
